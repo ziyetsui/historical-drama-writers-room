@@ -2,7 +2,7 @@
 
 手上只有一个故事念头，可以从立项开始。已经写到第三集，就带着卡住的那一场来查。下面列出公开工作包里的四个 skill，以及需要交给编剧室审稿的时机。
 
-[在线手册](https://ziyetsui.github.io/historical-drama-writers-room/) · [下载工作包 ZIP](https://github.com/ziyetsui/historical-drama-writers-room/archive/refs/heads/main.zip)
+[全部 320 项技能与适用场景](https://ziyetsui.github.io/historical-drama-writers-room/skills.html) · [在线手册](https://ziyetsui.github.io/historical-drama-writers-room/) · [下载工作包 ZIP](https://github.com/ziyetsui/historical-drama-writers-room/archive/refs/heads/main.zip)
 
 ## 我现在该调用哪个 skill？
 
