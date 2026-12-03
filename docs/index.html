@@ -1,0 +1,111 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>男频网剧系统 · 编剧使用教程</title><style>*{box-sizing:border-box}body{margin:0;background:#faf8f1;color:#282c25;font:17px/1.8 system-ui,sans-serif}main{max-width:58rem;margin:auto;padding:2rem clamp(1rem,5vw,4rem) 5rem}h1,h2,h3{font-family:Georgia,"Songti SC",serif;line-height:1.4}h1{font-size:clamp(2.5rem,7vw,4rem)}h2{margin-top:3rem;border-top:1px solid #bbb5a4;padding-top:1rem}a{color:#215b48;text-underline-offset:.2em}blockquote,pre{margin:1rem 0;padding:1rem 1.4rem;background:#efede2;border-left:4px solid #8a5c37;overflow-wrap:anywhere}blockquote p{margin:0}pre{white-space:pre-wrap}table{border-collapse:collapse;width:100%;font-size:.92em}th,td{text-align:left;vertical-align:top;border-bottom:1px solid #cdc7b6;padding:.5rem;overflow-wrap:anywhere}nav{margin-top:2rem}nav ul{display:flex;gap:.6rem 1rem;flex-wrap:wrap;list-style:none;padding:0}</style><main><h1 id="男频网剧系统">男频网剧系统</h1>
+<p>一套给编剧和 AI 写作助手一起用的中文工作包。你决定主角愿意付出什么，助手把这个选择写进立项、季纲和逐集场景。适合从一条历史材料开题，也可以带着两集现稿进来修戏。</p>
+<p><a href="https://github.com/ziyetsui/historical-drama-writers-room/archive/refs/heads/main.zip">下载工作包 ZIP</a> · <a href="https://github.com/ziyetsui/historical-drama-writers-room">GitHub 仓库</a></p>
+<nav aria-label="教程目录"><div class="toc">
+<ul>
+<li><a href="#男频网剧系统">男频网剧系统</a><ul>
+<li><a href="#第一次使用">第一次使用</a></li>
+<li><a href="#三个常用入口">三个常用入口</a></li>
+<li><a href="#实例-四轮写出-过秤-式的两集戏">实例 · 四轮写出《过秤》式的两集戏</a></li>
+<li><a href="#按任务查用法">按任务查用法</a></li>
+<li><a href="#下次怎样接着写">下次怎样接着写</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</nav><h2 id="第一次使用">第一次使用</h2>
+<p>在仓库首页点 <strong>Code → Download ZIP</strong>，解压后用 Codex 或其他能读写本地文件的写作助手打开整个文件夹。熟悉 Git 的读者也可以克隆仓库。</p>
+<pre><code class="language-sh">git clone https://github.com/ziyetsui/historical-drama-writers-room.git
+</code></pre>
+<p>把下面的话发给助手。网页供阅读与复制指令，写作在你打开的项目文件夹中进行。</p>
+<blockquote>
+<p>读 automations/连续剧开发.md。我要写两集架空河港戏，主角是会验秤的小吏。请从史料样卡挑一个能演出来的动作，给我权谋和限时两种开局。每案说清主角会失去什么，等我选。稿件存到作品/河港/。</p>
+</blockquote>
+<h2 id="三个常用入口">三个常用入口</h2>
+<table>
+<thead>
+<tr>
+<th>手头有什么</th>
+<th>发给助手的话</th>
+<th>这轮拿到什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只有一个人物</td>
+<td>读 skills/plot-engine/SKILL.md。同一个验秤小吏，一个案子让他争到验秤权，另一个案子让他赶在散船前拿回欠粮。分别写出对手能如何反击。</td>
+<td>两条可比较的故事线</td>
+</tr>
+<tr>
+<td>已有季纲，一场对质太平</td>
+<td>读 skills/trope-desk/SKILL.md。按这场戏现有的秤票、证人和散船时限，给我两种逼账房改口的动作，说明下一场谁会吃亏。</td>
+<td>桥段、前置条件与后果</td>
+</tr>
+<tr>
+<td>两集接不上</td>
+<td>读 agents/编剧室.md，对照我给出的两集稿，找出第一处人物提前知道消息的场次。只修这处，再列受影响的后场。</td>
+<td>带集场号的诊断和最小改动</td>
+</tr>
+</tbody>
+</table>
+<h2 id="实例-四轮写出-过秤-式的两集戏">实例 · 四轮写出《过秤》式的两集戏</h2>
+<p>下面借包内样稿演示怎么发指令。你可以替换人物和期限。每轮最后一句指定交付物，方便下一轮接着同一份稿写。</p>
+<h3 id="第一轮-让人相信一次承诺">第一轮 · 让人相信一次承诺</h3>
+<blockquote>
+<p>读 skills/history-desk/史料卡.md，选徙木立信。提取围观者什么时候开始相信承诺，把可查的记载和我新增的河港仓规分开，写入作品/河港/01史料卡.md。再给两案，写入02立项.md。</p>
+</blockquote>
+<p>检查两案的代价。《过秤》的权谋线要有人交出独自验秤的权力，限时线要在散船前凑齐秤票。如果两个结局只是抓到不同的坏人，让助手重写主角最后一次选择。</p>
+<h3 id="第二轮-选线并倒推两集">第二轮 · 选线并倒推两集</h3>
+<blockquote>
+<p>选权谋线，第二集加散船期限。读 skills/episode-room/SKILL.md，倒推两集季纲。每集记下谁握有凭据、当集兑现什么、还欠谁什么。保存为作品/河港/03季纲.md。</p>
+</blockquote>
+<p>样稿第一集让工人当场补足二两；账房随即问，第八袋由谁来赔？把这个缺口留到第二集，私人的赔付才有理由变成集体验秤。</p>
+<h3 id="第三轮-把证据交到演员手里">第三轮 · 把证据交到演员手里</h3>
+<blockquote>
+<p>按季纲写两集，各两场，存到作品/河港/分集/第01集.md 和第02集.md。第一集让观众看见阿芦如何处理秤票，第二集让她用同一张票质疑整船总账。每场收在一个可见动作上。</p>
+</blockquote>
+<p>翻到样稿第一集，找阿芦把折票塞进袖口的动作，再读第二集她把票压在印上的动作。删掉前者，后者就像编剧临时塞进来的一件证物。<a href="https://github.com/ziyetsui/historical-drama-writers-room/blob/main/examples/%E8%BF%87%E7%A7%A4.md">《过秤》全文</a></p>
+<h3 id="第四轮-找到第一处断点再改">第四轮 · 找到第一处断点再改</h3>
+<blockquote>
+<p>读 agents/编剧室.md。逐场检查观众见过哪些凭据、谁有资格辨认、谁承担损失。给我第一处断点、最小补拍动作和受影响的后场。等我选定改法，再同步季纲和分集稿。</p>
+</blockquote>
+<p>另一份试跑《少一横》留下了具体改稿记录。首稿里，漏记工钱的经手人也是唯一证人。修稿让搬工亲手认出轮班板上的刀口，钱头再把板与工页相对，观众便能看懂为什么柜里该补二十文。<a href="https://github.com/ziyetsui/historical-drama-writers-room/blob/main/%E8%AF%95%E8%B7%91%E8%AE%B0%E5%BD%95/2026-12-02-%E5%B0%91%E4%B8%80%E6%A8%AA.md">读《少一横》的审稿回放</a></p>
+<h2 id="按任务查用法">按任务查用法</h2>
+<table>
+<thead>
+<tr>
+<th>卡在哪里</th>
+<th>打开哪份文件</th>
+<th>编剧要决定什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有典故，还没有当代观众能看懂的冲突</td>
+<td><a href="https://github.com/ziyetsui/historical-drama-writers-room/blob/main/skills/history-desk/SKILL.md">史料台</a></td>
+<td>哪个动作可以迁移，哪条制度还要核实</td>
+</tr>
+<tr>
+<td>两个开局都想写</td>
+<td><a href="https://github.com/ziyetsui/historical-drama-writers-room/blob/main/skills/plot-engine/SKILL.md">故事开发</a></td>
+<td>哪个季终选择值得花一季铺垫</td>
+</tr>
+<tr>
+<td>中段反复查同一种线索</td>
+<td><a href="https://github.com/ziyetsui/historical-drama-writers-room/blob/main/skills/episode-room/SKILL.md">连续剧编排</a></td>
+<td>这一集的胜利给下一集制造了什么麻烦</td>
+</tr>
+<tr>
+<td>朝堂争论只剩互相解释</td>
+<td><a href="https://github.com/ziyetsui/historical-drama-writers-room/blob/main/skills/trope-desk/references/%E5%AE%AB%E5%BB%B7%E5%89%A7%E6%9C%AC%E6%A2%97%E5%8D%A1.md">宫廷剧本梗卡</a></td>
+<td>谁能要求对方出示凭据，谁有权拒绝</td>
+</tr>
+<tr>
+<td>人物换招缺少触发点</td>
+<td><a href="https://github.com/ziyetsui/historical-drama-writers-room/blob/main/skills/trope-desk/references/%E4%B8%AD%E5%9B%BD%E5%89%A7%E6%9C%AC%E6%A2%97%E5%8D%A1.md">中国话剧与京剧梗卡</a></td>
+<td>观众看见哪个动作，才会相信对方改了主意</td>
+</tr>
+</tbody>
+</table>
+<h2 id="下次怎样接着写">下次怎样接着写</h2>
+<p>重新打开同一项目，把剧名、上次定下的选择和本次要改的集场告诉助手。例如：“先读作品/河港/03季纲.md 和分集/第02集.md。沿用工头取得验秤席位的结尾，给我第三集开场两案。先让我选，再写正文。” 你的剧稿保存在本机 <code>作品/</code> 下，公开工作包示例在 <code>examples/</code> 下。</p></main></html>
